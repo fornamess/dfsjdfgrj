@@ -279,7 +279,7 @@ local function checkForRejoin()
             
             -- Ждем немного и перезапускаем
             wait(2)
-            loadstring(game:HttpGet("https://raw.githubusercontent.com/your-repo/AutoPetSeller.lua/main/AutoPetSeller.lua"))()
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/fornamess/dfsjdfgrj/refs/heads/main/arbuz.lua"))()
         end
     end)
     
